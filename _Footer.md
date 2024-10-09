@@ -4,7 +4,7 @@
 
 ### `pp.x pp.in > pp.out`
 
-O/P : stm.cube and tmp.pp
+_### O/P : stm.cube and tmp.pp_
 
 
 
